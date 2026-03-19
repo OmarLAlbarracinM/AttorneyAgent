@@ -1,0 +1,6 @@
+# Dependencias para FastMCP y Firebase
+mcp==1.3.0
+google-cloud-firestore>=2.15.0
+pydantic==2.10.6
+uvicorn==0.34.0
+starlette==0.45.3
